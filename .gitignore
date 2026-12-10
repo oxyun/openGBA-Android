@@ -1,0 +1,10 @@
+/build/
+/build-*/
+/.cache/
+android/**/.gradle/
+android/**/build/
+android/**/*.iml
+local.properties
+*.pdb
+*.ilk
+*.exe
